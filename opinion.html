@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Marikina Times | Opinion</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            background-color: #f5f5f5;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        header {
+            background: #1a1a2e;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 4px solid #c9a227;
+        }
+
+        .newspaper-name {
+            font-size: 48px;
+            font-weight: bold;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+
+        .tagline {
+            font-family: Georgia, serif;
+            font-style: italic;
+            font-size: 18px;
+            color: #d4af37;
+        }
+
+        nav {
+            background: #2d2d44;
+            padding: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 30px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            text-transform: uppercase;
+        }
+
+        nav ul li a:hover {
+            background: #c9a227;
+            color: #1a1a2e;
+        }
+
+        .page-title {
+            background: #2d2d44;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .page-title h1 {
+            font-size: 32px;
+            letter-spacing: 3px;
+            margin: 0;
+        }
+
+        .page-title p {
+            color: #ccc;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+
+        .main-content {
+            padding: 40px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .editorial-label {
+            display: inline-block;
+            background: #c41e3a;
+            color: white;
+            padding: 5px 15px;
+            font-size: 12px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        .editorial h2 {
+            font-size: 32px;
+            color: #1a1a2e;
+            margin: 10px 0;
+        }
+
+        .author {
+            font-size: 14px;
+            color: #666;
+            font-style: italic;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #ddd;
+        }
+
+        .author span {
+            color: #1a1a2e;
+            font-weight: bold;
+            font-style: normal;
+        }
+
+        .opinion-text {
+            font-size: 17px;
+            color: #444;
+            line-height: 1.9;
+            text-align: justify;
+        }
+
+        .opinion-text p {
+            margin-bottom: 25px;
+            text-indent: 30px;
+        }
+
+        .opinion-text p:first-of-type::first-letter {
+            font-size: 56px;
+            float: left;
+            line-height: 1;
+            padding-right: 10px;
+            color: #1a1a2e;
+            font-weight: bold;
+        }
+
+        .call-to-action {
+            background: linear-gradient(to bottom, #f9f9f9, #fff);
+            border: 2px solid #c9a227;
+            padding: 25px;
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .call-to-action h3 {
+            color: #1a1a2e;
+            font-size: 20px;
+            margin: 0 0 10px 0;
+        }
+
+        .call-to-action p {
+            color: #666;
+            font-style: italic;
+            margin: 0;
+        }
+
+        .quote-box {
+            background: #1a1a2e;
+            color: white;
+            padding: 30px;
+            margin: 30px 0;
+            border-left: 4px solid #c9a227;
+        }
+
+        .quote-box p {
+            font-size: 20px;
+            font-style: italic;
+            margin: 0;
+        }
+
+        .quote-box .quote-author {
+            font-size: 14px;
+            color: #ccc;
+            margin-top: 15px;
+            font-style: normal;
+        }
+
+        .references {
+            background: #f9f9f9;
+            padding: 30px;
+            margin-top: 40px;
+            border-top: 3px solid #c9a227;
+        }
+
+        .references h3 {
+            font-size: 20px;
+            color: #1a1a2e;
+            margin: 0 0 20px 0;
+            text-transform: uppercase;
+        }
+
+        .references ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .references li {
+            padding: 12px 0;
+            border-bottom: 1px solid #eee;
+            font-size: 14px;
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .references li:last-child {
+            border-bottom: none;
+        }
+
+        .references a {
+            color: #1a1a2e;
+            text-decoration: none;
+        }
+
+        .references a:hover {
+            color: #c41e3a;
+        }
+
+        footer {
+            background: #1a1a2e;
+            color: #888;
+            text-align: center;
+            padding: 20px;
+            font-size: 12px;
+            border-top: 4px solid #c9a227;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="newspaper-name">Marikina Times</div>
+            <div class="tagline">Ang Marikit na Lungsod: Walk with Discipline, Lead with Integrity.</div>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="main.html">Home</a></li>
+                <li><a href="local.html">Local News</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="opinion.html">Opinion</a></li>
+                <li><a href="future.html">Future</a></li>
+            </ul>
+        </nav>
+
+        <div class="page-title">
+            <h1>Opinion Page</h1>
+            <p>Expressing personal views about local issues</p>
+        </div>
+
+        <div class="main-content">
+            <div class="editorial">
+                <span class="editorial-label">Editorial</span>
+                <h2>Helping Everyone Join the Digital World</h2>
+                <p class="author">By <span>Airo Shelby R> Driz | Grade 9 STE Student </span> | March 15, 2026</p>
+                
+                <div class="opinion-text">
+                    <p>Marikina is famous for being a clean and disciplined city. Now, our city is becoming even more modern by putting many government services online, like the new e-Concern portal. While this is great for young people like us, we should think about the people who might find this difficult. Many of our local shoemakers and senior citizens don't know how to use the internet or apps very well. If we want our city to truly progress, we have to make sure no one is left behind."</p>
+                    
+                    <p>The main reason this is a problem is that there aren't many places where older people can learn these new digital skills. While we grew up using phones, our lolo and lolas might feel scared of making a mistake online. Also, not every family in Marikina has a fast internet connection at home. My suggestion is for the city to build "Digital Hubs" in every Barangay Hall. These hubs can be places where students like us can volunteer to teach seniors how to use the city's new websites and apps.</p>
+                    
+                    <div class="call-to-action">
+                        <h3> JOIN THE MOVEMENT!</h3>
+                        <p>If you want to help, go to your Barangay Hall and sign up to be a volunteer today!</p>
+                    </div>
+                    
+                    <p>If we help our seniors learn technology, we make our community much stronger and more connected. lets sure every Marikenyo knows how to use them. I hope the Marikina Youth Council can start a program where students help the elderly with technology this summer. Let's work together to make sure everyone in our city can walk into the future with confidence.</p>
+                </div>
+                
+                <div class="quote-box">
+                    <p>"The true measure of a city's progress is how well it includes everyone in its journey forward."</p>
+                    <p class="quote-author">— Airo Shelby R. Driz</p>
+                </div>
+            </div>
+
+            <div class="references">
+                <h3> References</h3>
+                <ul>
+                    <li>Marikina City Government Shifts to 4-Day Workweek. (2026, March 9). <em>Manila Bulletin</em>. <a href="https://mb.com.ph/2026/03/09/marikina-govt-shifts-to-4-day-workweek" target="_blank">https://mb.com.ph/2026/03/09/marikina-govt-shifts-to-4-day-workweek</a></li>
+                    <li>MMDA, Marikina City Provide Additional Spaces for Seniors. (2025). <em>Philippine News Agency</em>. <a href="https://www.pna.gov.ph/articles/1268020" target="_blank">https://www.pna.gov.ph/articles/1268020</a></li>
+                    <li>Marikina Police Proactively Monitor Social Media. (2026, January 30). <em>Manila Bulletin</em>. <a href="https://mb.com.ph/2026/01/30/marikina-police-proactively-monitor-social-media" target="_blank">https://mb.com.ph/2026/01/30/marikina-police-proactively-monitor-social-media</a></li>
+                    <li>DPWH Fast-Tracks Dredging of Waterways in Marikina. (2026, February 15). <em>Philippine Information Agency</em>. <a href="https://pia.gov.ph/news/2026/02/15/dpwh-clears-marikina-waterways" target="_blank">https://pia.gov.ph/news/2026/02/15/dpwh-clears-marikina-waterways</a></li>
+                    <li>Reviving the Iconic Marikina Shoe Industry. (2025, October). <em>Daily Tribune</em>. <a href="https://tribune.net.ph/2025/10/22/marcy-teodoro-vows-to-revive-marikinas-iconic-shoe-industry" target="_blank">https://tribune.net.ph/2025/10/22/marcy-teodoro-vows-to-revive-marikinas-iconic-shoe-industry</a></li>
+                    <li>Guinness World Records: Largest Pair of Shoes. <em>Guinness World Records</em>. <a href="https://www.guinnessworldrecords.com/world-records/largest-pair-of-shoes" target="_blank">https://www.guinnessworldrecords.com/world-records/largest-pair-of-shoes</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2026 Marikina Times. All Rights Reserved.</p>
+            <p>Ang Marikit na Lungsod: Walk with Discipline, Lead with Integrity.</p>
+        </footer>
+    </div>
+</body>
+</html>

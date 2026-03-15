@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Marikina Times | Local News</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            background-color: #f5f5f5;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        header {
+            background: #1a1a2e;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 4px solid #c9a227;
+        }
+
+        .newspaper-name {
+            font-size: 48px;
+            font-weight: bold;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+
+        .tagline {
+            font-family: Georgia, serif;
+            font-style: italic;
+            font-size: 18px;
+            color: #d4af37;
+        }
+
+        nav {
+            background: #2d2d44;
+            padding: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 30px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            text-transform: uppercase;
+        }
+
+        nav ul li a:hover {
+            background: #c9a227;
+            color: #1a1a2e;
+        }
+
+        .page-title {
+            background: #2d2d44;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .page-title h1 {
+            font-size: 32px;
+            letter-spacing: 3px;
+            margin: 0;
+        }
+
+        .page-title p {
+            color: #ccc;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+
+        .main-content {
+            padding: 30px;
+        }
+
+        .article {
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #eee;
+        }
+
+        .article:last-child {
+            border-bottom: none;
+        }
+
+        .article-number {
+            display: inline-block;
+            background: #c9a227;
+            color: #1a1a2e;
+            width: 35px;
+            height: 35px;
+            line-height: 35px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 18px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+        }
+
+        .article h2 {
+            font-size: 26px;
+            color: #1a1a2e;
+            margin-bottom: 8px;
+        }
+
+        .article .subhead {
+            font-size: 18px;
+            color: #666;
+            font-style: italic;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .article-image {
+            width: 100%;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .article-image img {
+            width: 100%;
+            height: auto;
+            max-height: 300px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .article-image .img-caption {
+            font-size: 14px;
+            color: #666;
+            margin-top: 5px;
+            display: block;
+        }
+
+        .article p {
+            font-size: 16px;
+            color: #444;
+            margin-bottom: 15px;
+            text-align: justify;
+            line-height: 1.8;
+        }
+
+        .article .source {
+            display: inline-block;
+            background: #f0f0f0;
+            color: #666;
+            padding: 8px 15px;
+            font-size: 13px;
+            font-style: italic;
+            margin-top: 10px;
+            border-left: 3px solid #c9a227;
+        }
+
+        footer {
+            background: #1a1a2e;
+            color: #888;
+            text-align: center;
+            padding: 20px;
+            font-size: 12px;
+            border-top: 4px solid #c9a227;
+        }
+
+        @media (max-width: 768px) {
+            .newspaper-name {
+                font-size: 32px;
+            }
+            nav ul li a {
+                padding: 12px 15px;
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="newspaper-name">Marikina Times</div>
+            <div class="tagline">Ang Marikit na Lungsod: Walk with Discipline, Lead with Integrity.</div>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="main.html">Home</a></li>
+                <li><a href="local.html">Local News</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="opinion.html">Opinion</a></li>
+                <li><a href="future.html">Future</a></li>
+            </ul>
+        </nav>
+
+        <div class="page-title">
+            <h1>Local News</h1>
+            <p>Detailed reporting of local events in Marikina City</p>
+        </div>
+
+        <div class="main-content">
+            
+            <div class="article">
+                <span class="article-number">1</span>
+                <h2>Marikina Government Starts 4-Day Workweek</h2>
+                <p class="subhead">City Hall changes its schedule to save on electricity and fuel.</p>
+                
+                <div class="article-image">
+                    <img src="https://i.pinimg.com/736x/18/16/85/181685e070cb88e703f523145770fa0f.jpg" alt="Marikina City Hall">
+                    <span class="img-caption">Marikina City Hall Official Photo</span>
+                </div>
+
+                <p>Mayor Maan Teodoro recently signed an order that changes the work schedule for city hall employees to just four days a week. Instead of the usual five days, they will now work from Monday to Thursday to help the city save on energy costs. The new office hours are from 8 a.m. to 7 p.m. so that workers still finish their 40 hours of work.</p>
+                <p>Even though the offices are closed on Fridays, the police and rescue teams will still be working 24/7. This plan is a smart way for our city to handle the rising prices of oil and electricity today. The city government believes this initiative will set an example for other local government units in Metro Manila.</p>
+                <span class="source">Source: Manila Bulletin News</span>
+            </div>
+
+            <div class="article">
+                <span class="article-number">2</span>
+                <h2>New Parks Opened for Marikina Senior Citizens</h2>
+                <p class="subhead">Local leaders and MMDA team up to build more green spaces.</p>
+                
+                <div class="article-image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1NI1iXgB3vtlhqcE5ZUFoV7ThYTAmDn9PeQ&s" alt="Senior Citizens Park">
+                    <span class="img-caption">Senior Citizens Park in Barangay Jesus Dela Peña</span>
+                </div>
+
+                <p>The MMDA and our local government just opened a newly fixed park in Barangay Jesus Dela Peña for everyone to enjoy. This project was made specifically to give our lolo and lolas a safe place to exercise and relax. The park now has better lights, nice walkways, and comfortable benches for people who want to hang out.</p>
+                <p>Our local officials believe that having these green spaces is very important for the health of the community. Marikina is once again showing other cities how to turn small pieces of land into beautiful parks. The park also includes exercise equipment designed specifically for elderly residents.</p>
+                <span class="source">Source: PNA News - Marikina Green Spaces</span>
+            </div>
+
+            <div class="article">
+                <span class="article-number">3</span>
+                <h2>Marikina Police Use Social Media for City Safety</h2>
+                <p class="subhead">Residents can now report crimes and issues through Facebook.</p>
+                
+                <div class="article-image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdgGvEndsOqwekSByuBOJnrj1K32HF3wosUA&s" alt="Police Social Media">
+                    <span class="img-caption">Marikina Police Safety Watch Program</span>
+                </div>
+
+                <p>The Marikina Police have a new project called "Safety Watch" that lets residents report crimes using their official social media pages. This makes it much easier for people to ask for help without having to go all the way to the police station. Since many students and young people are always online, the police can now get information much faster than before.</p>
+                <p>This project helps keep Marikina one of the safest cities to live in around Metro Manila. It shows that our police are keeping up with technology to make our neighborhoods more peaceful. The police have already responded to several tips through this new platform.</p>
+                <span class="source">Source: Manila Bulletin - Marikina Police Update</span>
+            </div>
+
+            <div class="article">
+                <span class="article-number">4</span>
+                <h2>Cleaning the Marikina River to Stop Flooding</h2>
+                <p class="subhead">DPWH works fast to clear the river before the rainy season starts.</p>
+                
+                <div class="article-image">
+                    <img src="https://mb.com.ph/manilabulletin/uploads/images/2025/07/26/29792.webp" alt="Marikina River">
+                    <span class="img-caption">Marikina River Dredging Project</span>
+                </div>
+
+                <p>The DPWH is currently busy dredging or digging up the Marikina River to make it deeper so it can hold more water. Engineering teams are working extra hard to remove all the trash and sand that have piled up over the past few months. This is a very important project because it helps protect low-lying areas like Tumana and Malanday from floods.</p>
+                <p>We are all encouraged to help by not throwing our garbage into the river or drainage systems. If the river is clean and deep, our families will be much safer during big storms and typhoons. The dredging is expected to be completed before the rainy season begins.</p>
+                <span class="source">Source: PIA News - Marikina Dredging</span>
+            </div>
+
+            <div class="article">
+                <span class="article-number">5</span>
+                <h2>Big Grant Given to Marikina Shoe Industry</h2>
+                <p class="subhead">DTI and the city government help local shoemakers get modern tools.</p>
+                
+                <div class="article-image">
+                    <img src="https://i0.wp.com/thelasallian.com/wp-content/uploads/2024/07/MENAGE-MARIKINA-SHOES-ANGEKYLA-BAROQUILLO-PREVIEW-min.jpg?fit=1200%2C630&ssl=1" alt="Marikina Shoes">
+                    <span class="img-caption">Local Shoe Industry in Marikina</span>
+                </div>
+
+                <p>Our local government and the DTI have partnered up to give a new grant to help our shoemakers. This money will be used to buy new machines and better materials so our shoes can compete with famous brands. Mayor Teodoro said that we need to protect our title as the "Shoe Capital" by helping our local workers.</p>
+                <p>There will also be special training programs for young designers who want to learn how to make world-class shoes. This support gives our historic shoe industry a better chance to grow and become popular again. The grant is expected to benefit over 500 local shoemakers and their families.</p>
+                <span class="source">Source: Daily Tribune - Shoe Industry Grant</span>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2026 Marikina Times. All Rights Reserved.</p>
+            <p>Ang Marikit na Lungsod: Walk with Discipline, Lead with Integrity.</p>
+        </footer>
+    </div>
+</body>
+</html>

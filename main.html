@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Marikina Times | Front Page</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            background-color: #f5f5f5;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        header {
+            background: #1a1a2e;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 4px solid #c9a227;
+        }
+
+        .newspaper-name {
+            font-size: 48px;
+            font-weight: bold;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+
+        .tagline {
+            font-family: Georgia, serif;
+            font-style: italic;
+            font-size: 18px;
+            color: #d4af37;
+            margin-bottom: 15px;
+        }
+
+        .header-info {
+            font-size: 14px;
+            color: #ccc;
+            border-top: 1px solid #444;
+            padding-top: 10px;
+            margin-top: 10px;
+        }
+
+        .breaking-news {
+            background: #c41e3a;
+            color: white;
+            padding: 12px 20px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 16px;
+            letter-spacing: 1px;
+        }
+
+        .breaking-news span {
+            background: #fff;
+            color: #c41e3a;
+            padding: 3px 12px;
+            margin-right: 15px;
+            font-size: 12px;
+            text-transform: uppercase;
+        }
+
+        nav {
+            background: #2d2d44;
+            padding: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 30px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            text-transform: uppercase;
+        }
+
+        nav ul li a:hover {
+            background: #c9a227;
+            color: #1a1a2e;
+        }
+
+        .main-content {
+            padding: 30px;
+        }
+
+        .headline-section {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #ddd;
+        }
+
+        .headline-section h1::before,
+        .headline-section h1::after {
+            content: "✦";
+            color: #c9a227;
+            margin: 0 10px;
+            font-size: 28px;
+        }
+
+        .headline-section h1 {
+            font-size: 36px;
+            color: #1a1a2e;
+            margin-bottom: 10px;
+            line-height: 1.3;
+        }
+
+        .headline-section .subhead {
+            font-size: 18px;
+            color: #666;
+            font-style: italic;
+        }
+
+        .featured-image {
+            width: 100%;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .featured-image img {
+            width: 100%;
+            height: auto;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .featured-image .img-caption {
+            font-size: 14px;
+            color: #666;
+            margin-top: 8px;
+            display: block;
+        }
+
+        .article-preview {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .article-card {
+            border: 1px solid #ddd;
+            padding: 20px;
+        }
+
+        .article-card h3 {
+            font-size: 18px;
+            color: #1a1a2e;
+            margin-bottom: 10px;
+        }
+
+        .article-card p {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        .article-card .read-more {
+            color: #c41e3a;
+            font-size: 13px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+    
+        h2 {
+            text-align: center;
+            font-size: 24px;
+            color: #1a1a2e;
+            margin-bottom: 25px;
+            border-bottom: 2px solid #c9a227;
+            padding-bottom: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        h2::before,
+        h2::after {
+            content: "✦";
+            color: #c9a227;
+            margin: 0 10px;
+            font-size: 22px;
+        }
+
+        footer {
+            background: #1a1a2e;
+            color: #888;
+            text-align: center;
+            padding: 20px;
+            font-size: 12px;
+            border-top: 4px solid #c9a227;
+        }
+
+        .date-badge {
+            display: inline-block;
+            background: #c9a227;
+            color: #1a1a2e;
+            padding: 5px 15px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        @media (max-width: 768px) {
+            .newspaper-name {
+                font-size: 32px;
+            }
+            nav ul li a {
+                padding: 12px 15px;
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="newspaper-name">Marikina Times</div>
+            <div class="tagline">Ang Marikit na Lungsod: Walk with Discipline, Lead with Integrity.</div>
+            <div class="header-info">Sunday, March 15, 2026 | Spring Edition | Marikina City, Philippines</div>
+        </header>
+
+        <div class="breaking-news">
+            <span>BREAKING</span> NEW MARIKINA E-CONCERN PORTAL GOES LIVE: Residents can now report barangay issues in real-time!
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="main.html">Home</a></li>
+                <li><a href="local.html">Local News</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="opinion.html">Opinion</a></li>
+                <li><a href="future.html">Future</a></li>
+            </ul>
+        </nav>
+
+        <div class="main-content">
+            <div class="date-badge">SUNDAY EDITION</div>
+
+            <div class="headline-section">
+                <h1>Marikina City Government Shifts to 4-Day Workweek</h1>
+                <p class="subhead">City Hall implements new schedule to save on electricity and fuel costs</p>
+            </div>
+
+            <div class="featured-image">
+                <img src="https://i.pinimg.com/736x/18/16/85/181685e070cb88e703f523145770fa0f.jpg" alt="Marikina City Hall">
+                <span class="img-caption">Photo: Marikina City Government Official</span>
+            </div>
+
+            <p style="text-align: center; font-size: 16px; color: #444; margin-bottom: 30px; line-height: 1.8;">
+                <strong>Marikina City</strong> — Mayor Maan Teodoro recently signed an order that changes the work schedule for city hall employees to just four days a week. Instead of the usual five days, they will now work from Monday to Thursday to help the city save on energy costs. The new office hours are from 8 a.m. to 7 p.m. so that workers still finish their 40 hours of work.
+            </p>
+
+            <h2>More Local Stories</h2>
+
+            <div class="article-preview">
+                <div class="article-card">
+                    <h3>New Parks Opened for Marikina Senior Citizens</h3>
+                    <p>MMDA and local government team up to build more green spaces in Barangay Jesus Dela Peña.</p>
+                    <a href="https://www.pna.gov.ph/articles/1268020" class="read-more">Read More →</a>
+                </div>
+
+                <div class="article-card">
+                    <h3>Marikina Police Use Social Media for City Safety</h3>
+                    <p>Residents can now report crimes through Facebook with the new "Safety Watch" project.</p>
+                    <a href="https://mb.com.ph/2026/01/30/marikina-police-proactively-monitor-social-media-urge-residents-to-report-crimes" class="read-more">Read More →</a>
+                </div>
+
+                <div class="article-card">
+                    <h3>Cleaning the Marikina River to Stop Flooding</h3>
+                    <p>DPWH works fast to clear the river before the rainy season starts.</p>
+                    <a href="https://www.philstar.com/nation/2026/03/05/2512171/dpwh-marikina-dredging-rushed" class="read-more">Read More →</a>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2026 Marikina Times. All Rights Reserved.</p>
+            <p>Ang Marikit na Lungsod: Walk with Discipline, Lead with Integrity.</p>
+        </footer>
+    </div>
+</body>
+</html>

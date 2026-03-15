@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Marikina Times | Community</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            background-color: #f5f5f5;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        header {
+            background: #1a1a2e;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 4px solid #c9a227;
+        }
+
+        .newspaper-name {
+            font-size: 48px;
+            font-weight: bold;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+
+        .tagline {
+            font-family: Georgia, serif;
+            font-style: italic;
+            font-size: 18px;
+            color: #d4af37;
+        }
+
+        nav {
+            background: #2d2d44;
+            padding: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 30px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            text-transform: uppercase;
+        }
+
+        nav ul li a:hover {
+            background: #c9a227;
+            color: #1a1a2e;
+        }
+
+        .page-title {
+            background: #2d2d44;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .page-title h1 {
+            font-size: 32px;
+            letter-spacing: 3px;
+            margin: 0;
+        }
+
+        .page-title p {
+            color: #ccc;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+
+        .main-content {
+            padding: 30px;
+        }
+
+        h2 {
+            font-size: 24px;
+            color: #1a1a2e;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #c9a227;
+        }
+
+        .issues-list {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 40px;
+        }
+
+        .issues-list li {
+            background: #f9f9f9;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-left: 4px solid #c9a227;
+        }
+
+        .issues-list li h3 {
+            font-size: 18px;
+            color: #1a1a2e;
+            margin-bottom: 8px;
+        }
+
+        .issues-list li p {
+            font-size: 15px;
+            color: #555;
+            margin: 0;
+        }
+
+        .events-list {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 40px;
+        }
+
+        .events-list li {
+            background: linear-gradient(to bottom, #f8f8f8, #fff);
+            border: 1px solid #eee;
+            padding: 15px 20px;
+            margin-bottom: 12px;
+        }
+
+        .events-list li strong {
+            color: #1a1a2e;
+            display: block;
+            font-size: 16px;
+        }
+
+        .events-list li span {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .did-you-know {
+            background: linear-gradient(135deg, #1a1a2e 0%, #2d2d44 100%);
+            color: white;
+            padding: 30px;
+            margin-top: 30px;
+        }
+
+        .did-you-know h3 {
+            font-size: 24px;
+            color: #c9a227;
+            margin-bottom: 25px;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+
+        .fact-box {
+            padding: 20px;
+            background: rgba(255,255,255,0.05);
+            border-left: 3px solid #c9a227;
+            margin-bottom: 20px;
+        }
+
+        .fact-box:last-child {
+            margin-bottom: 0;
+        }
+
+        .fact-box h4 {
+            font-size: 18px;
+            color: #c9a227;
+            margin-bottom: 10px;
+        }
+
+        .fact-box p {
+            font-size: 15px;
+            color: #ddd;
+            margin: 0;
+        }
+
+        .fact-box .stat {
+            font-size: 48px;
+            font-weight: bold;
+            color: #c9a227;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        footer {
+            background: #1a1a2e;
+            color: #888;
+            text-align: center;
+            padding: 20px;
+            font-size: 12px;
+            border-top: 4px solid #c9a227;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="newspaper-name">Marikina Times</div>
+            <div class="tagline">Ang Marikit na Lungsod: Walk with Discipline, Lead with Integrity.</div>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="main.html">Home</a></li>
+                <li><a href="local.html">Local News</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="opinion.html">Opinion</a></li>
+                <li><a href="future.html">Future</a></li>
+            </ul>
+        </nav>
+
+        <div class="page-title">
+            <h1>Community Features</h1>
+            <p>Highlighting issues and events affecting Marikina society</p>
+        </div>
+
+        <div class="main-content">
+            <h2>Top 5 Community Issues</h2>
+            <ol class="issues-list">
+                <li>
+                    <h3> 1. Flood Control Maintenance</h3>
+                    <p>Residents are calling for a strict audit of drainage projects in flood-prone barangays to ensure they can withstand upcoming storms.</p>
+                </li>
+                <li>
+                    <h3> 2. Digital Literacy Gap</h3>
+                    <p>Many elderly Marikinians struggle to use the new online government portals, creating a need for community-led tech training programs.</p>
+                </li>
+                <li>
+                    <h3> 3. Solid Waste Management</h3>
+                    <p>Despite being a clean city, some areas in Barangay Tumana face challenges with strict waste segregation compliance and trash collection schedules.</p>
+                </li>
+                <li>
+                    <h3> 4. Traffic in Commercial Zones</h3>
+                    <p>Rising vehicle volume near the Marikina Town Center is causing significant delays for daily commuters and local tricycle drivers.</p>
+                </li>
+                <li>
+                    <h3> 5. Rising Cost of Goods</h3>
+                    <p>Local market vendors and consumers are feeling the pressure of inflation, leading to demands for more "Diskwento Caravans" in the city.</p>
+                </li>
+            </ol>
+
+            <h2>Upcoming Local Events</h2>
+            <ul class="events-list">
+                <li>
+                    <strong>Marikina Shoe Expo 2026</strong>
+                    <span>A month-long showcase of world-class footwear at Freedom Park.</span>
+                </li>
+                <li>
+                    <strong>City-Wide Barangay Clean-Up</strong>
+                    <span>A community volunteer event to clear local waterways on the last Saturday of the month.</span>
+                </li>
+                <li>
+                    <strong>Youth Tech Summit</strong>
+                    <span>A workshop for students on AI and robotics held at the Marikina Science High School.</span>
+                </li>
+                <li>
+                    <strong>Local Farmer's Market</strong>
+                    <span>A weekend event in Barangay Concepcion featuring fresh produce from nearby provinces.</span>
+                </li>
+            </ul>
+
+            <div class="did-you-know">
+                <h3> Did You Know?</h3>
+                
+                <div class="fact-box">
+                    <span class="stat">70%</span>
+                    <h4>Local Statistic</h4>
+                    <p>Marikina is the "Shoe Capital of the Philippines," producing approximately 70% of the country's footwear.</p>
+                </div>
+
+                <div class="fact-box">
+                    <h4>Historical Fact</h4>
+                    <p>Barangay Jesus Dela Peña is home to the first-ever Catholic Mass in Marikina, held in a simple stone chapel back in 1630.</p>
+                </div>
+
+                <div class="fact-box">
+                    <h4>Fun Fact</h4>
+                    <p>Marikina holds the Guinness World Record for the Largest Pair of Shoes, measuring 5.29 meters long and 2.37 meters wide!</p>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2026 Marikina Times. All Rights Reserved.</p>
+            <p>Ang Marikit na Lungsod: Walk with Discipline, Lead with Integrity.</p>
+        </footer>
+    </div>
+</body>
+</html>

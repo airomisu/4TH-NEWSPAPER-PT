@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Marikina Times | Future </title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            background-color: #f5f5f5;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        header {
+            background: linear-gradient(to bottom, #1a1a2e, #2d4a3e);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 4px solid #c9a227;
+        }
+
+        .newspaper-name {
+            font-size: 48px;
+            font-weight: bold;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+
+        .tagline {
+            font-family: Georgia, serif;
+            font-style: italic;
+            font-size: 18px;
+            color: #d4af37;
+        }
+
+        nav {
+            background: #2d2d44;
+            padding: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 30px;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            text-transform: uppercase;
+        }
+
+        nav ul li a:hover {
+            background: #c9a227;
+            color: #1a1a2e;
+        }
+
+        .hero {
+            background: linear-gradient(to bottom right, #1a1a2e, #2d4a3e);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .year-badge {
+            background: #c9a227;
+            color: #1a1a2e;
+            padding: 8px 20px;
+            font-size: 14px;
+            font-weight: bold;
+            text-transform: uppercase;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin: 15px 0;
+        }
+
+        .hero .subtitle {
+            font-size: 18px;
+            color: #ccc;
+            font-style: italic;
+        }
+
+        .hero .author {
+            margin-top: 25px;
+            color: #c9a227;
+            font-size: 14px;
+        }
+
+        .main-content {
+            padding: 40px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .vision-text {
+            font-size: 17px;
+            color: #444;
+            line-height: 1.9;
+            text-align: justify;
+        }
+
+        .vision-text p {
+            margin-bottom: 25px;
+        }
+
+        .vision-text p:first-of-type::first-letter {
+            font-size: 56px;
+            float: left;
+            line-height: 1;
+            padding-right: 12px;
+            color: #1a1a2e;
+            font-weight: bold;
+        }
+
+        .future-quote {
+            background: #f5f5f5;
+            border-left: 4px solid #2d4a3e;
+            padding: 25px 30px;
+            margin: 30px 0;
+        }
+
+        .future-quote p {
+            font-size: 18px;
+            color: #1a1a2e;
+            font-style: italic;
+            margin: 0;
+        }
+
+        .future-quote .quote-author {
+            font-size: 14px;
+            color: #666;
+            margin-top: 10px;
+            font-style: normal;
+        }
+
+        .predictions h2 {
+            text-align: center;
+            font-size: 24px;
+            color: #1a1a2e;
+            margin-bottom: 25px;
+        }
+
+        .predictions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .prediction-card {
+            background: linear-gradient(to bottom, #f9f9f9, #fff);
+            border: 1px solid #eee;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .prediction-card .icon {
+            font-size: 36px;
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        .prediction-card h3 {
+            font-size: 16px;
+            color: #1a1a2e;
+            margin: 0 0 10px 0;
+        }
+
+        .prediction-card p {
+            font-size: 14px;
+            color: #666;
+            margin: 0;
+        }
+
+        .closing {
+            background: linear-gradient(to bottom right, #1a1a2e, #2d4a3e);
+            color: white;
+            padding: 40px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .closing h3 {
+            font-size: 24px;
+            color: #c9a227;
+            margin: 0 0 15px 0;
+        }
+
+        .closing p {
+            font-size: 16px;
+            color: #ddd;
+            line-height: 1.7;
+        }
+
+        .closing .highlight {
+            color: #c9a227;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #1a1a2e;
+            color: #888;
+            text-align: center;
+            padding: 20px;
+            font-size: 12px;
+            border-top: 4px solid #c9a227;
+        }
+
+        @media (max-width: 768px) {
+            .newspaper-name {
+                font-size: 32px;
+            }
+            nav ul li a {
+                padding: 12px 15px;
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="newspaper-name">Marikina Times</div>
+            <div class="tagline">Ang Marikit na Lungsod: Walk with Discipline, Lead with Integrity.</div>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="main.html">Home</a></li>
+                <li><a href="local.html">Local News</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="opinion.html">Opinion</a></li>
+                <li><a href="future.html">Future</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero">
+            <span class="year-badge">Special Feature</span>
+            <h1>THE FUTURE:<br>A Greener and More Connected City</h1>
+            <p class="subtitle">Envisioning the future of our beloved city</p>
+            <p class="author">By Airo Shelby R Driz a Grade 9 STE Student </p>
+        </div>
+
+        <div class="main-content">
+            <div class="vision-text">
+                <p>By the year 2035, I imagine Marikina will be a city that uses smart technology to make our daily lives easier while keeping our values of discipline. In schools like Marikina Science High School, classrooms will likely be equipped with high-speed internet and tablets for every student, making it easier to collaborate on projects without using so much paper. Instead of holograms, we will use better digital libraries and online platforms that allow us to attend workshops from experts all over the country. The Marikina River will remain a center of our community, with improved river parks and perhaps a small fleet of solar-powered boats to help people move between barangays more quickly during rush hour.</p>
+                
+                <p>Our local government will likely be fully paperless, allowing parents to pay for house taxes or apply for scholarships through a single mobile app. This means no more spending hours waiting in line at the City Hall. We also expect more youth centers that teach us practical skills like 3D printing and sustainable shoe design, ensuring our local industry survives in the modern world. With better waste-tracking sensors on our trash bins, the city can stay cleaner and more efficient than ever. This future is realistic because we already have the discipline; we just need to use the right tools to keep Marikina moving forward.</p>
+            </div>
+
+            <div class="future-quote">
+                <p>"The best way to predict the future is to create it. Marikina 2035 starts with the decisions we make today."</p>
+                <p class="quote-author">— Airo Shelby R. Driz</p>
+            </div>
+
+            <div class="predictions">
+                <h2>🚀 What to Expect in 2035</h2>
+                <div class="predictions-grid">
+                    <div class="prediction-card">
+                        <span class="icon">📚</span>
+                        <h3>Smart Classrooms</h3>
+                        <p>High-speed internet and tablets in every classroom</p>
+                    </div>
+
+                    <div class="prediction-card">
+                        <span class="icon">🌊</span>
+                        <h3>Solar Boats</h3>
+                        <p>Eco-friendly transport on the Marikina River</p>
+                    </div>
+
+                    <div class="prediction-card">
+                        <span class="icon">📱</span>
+                        <h3>Paperless Government</h3>
+                        <p>Single mobile app for all city services</p>
+                    </div>
+
+                    <div class="prediction-card">
+                        <span class="icon">👟</span>
+                        <h3>Modern Shoe Industry</h3>
+                        <p>3D printing and sustainable shoe design</p>
+                    </div>
+
+                    <div class="prediction-card">
+                        <span class="icon">♻️</span>
+                        <h3>Smart Waste Management</h3>
+                        <p>Sensors on trash bins for efficient collection</p>
+                    </div>
+
+                    <div class="prediction-card">
+                        <span class="icon">🎓</span>
+                        <h3>Youth Innovation Centers</h3>
+                        <p>Workshops on AI, robotics, and tech skills</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="closing">
+                <h3> Promise to Marikina</h3>
+                <p> We will have discipline and we will build a city that our ancestors would be proud of. Together, let's make <span class="highlight">Marikina 2035</span> a reality!</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2026 Marikina Times. All Rights Reserved.</p>
+            <p>Ang Marikit na Lungsod: Walk with Discipline, Lead with Integrity.</p>
+        </footer>
+    </div>
+</body>
+</html>
